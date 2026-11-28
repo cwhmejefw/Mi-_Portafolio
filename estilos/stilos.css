@@ -483,6 +483,32 @@ body.oscuro .tarjeta {
 }
 
 
+body.oscuro {
+    --fondo: #e2aef2;
+    --texto: #E2E8F0;
+    --borde: #ef8ec3;
+    --primario: #e75e80;
+}
+
+body.oscuro .tarjeta {
+    background-color: #f4acb7;
+}
+
+/* Elementos adicionales del modo oscuro */
+body.oscuro .mini-tarjeta {
+    background-color: #efcfe3;
+}
+
+body.oscuro .error {
+    color: #B91C1C;
+}
+
+body.oscuro .exito {
+    color: #15803D;
+}
+
+
+
 /* 20. Total de proyectos */
 .total { font-weight: 600; color: var(--acento); }
 
