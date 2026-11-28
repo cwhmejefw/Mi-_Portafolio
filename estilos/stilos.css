@@ -462,6 +462,7 @@ body {
     }
 }
 
+
 /* 19. Modo oscuro */
 .boton-tema {
     margin-top: 1rem;
@@ -471,15 +472,23 @@ body {
 }
 
 body.oscuro {
-    --fondo: #1e1e1e;
+    --fondo: #e2aef2;
     --texto: #E2E8F0;
-    --borde: #444444;
-    --primario: #f4acb7;
+    --borde: #ef8ec3;
+    --primario: #e75e80;
+
+    background-color: var(--fondo);
+    color: var(--texto);
 }
 
 body.oscuro .tarjeta {
-    background-color: #2d2d2d;
+    background-color: #f4acb7;
 }
+
+body.oscuro .tarjeta h2 {
+    color: var(--primario);
+}
+
 
 /* 20. Total de proyectos */
 .total { font-weight: 600; color: var(--acento); }
