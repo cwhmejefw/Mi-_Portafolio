@@ -1,7 +1,7 @@
 // app.js: interactividad del portafolio
 
 // 1. Prueba de conexión
-console.log("app.js conectado");
+console.log("apps.js conectado");
 
 // 2. Año automático en el pie
 const anio = new Date().getFullYear();
