@@ -463,6 +463,7 @@ body {
 }
 
 
+
 /* 19. Modo oscuro */
 .boton-tema {
     margin-top: 1rem;
@@ -472,9 +473,9 @@ body {
 }
 
 body.oscuro {
-    --fondo: #252525;
+    --fondo: #555555;
     --texto: #FFFFFF;
-    --borde: #686868;
+    --borde: #999999;
     --primario: #F4ACB7;
 
     background-color: var(--fondo);
@@ -482,34 +483,28 @@ body.oscuro {
 }
 
 body.oscuro .cabecera {
-    background-color: #292929;
+    background-color: #666666;
     color: #FFFFFF;
 }
 
 body.oscuro .tarjeta {
-    background-color: #3B3B3B;
-    border-color: var(--borde);
+    background-color: #707070;
+    border-color: #999999;
+    color: #FFFFFF;
 }
 
 body.oscuro .tarjeta h2 {
     color: #F4ACB7;
 }
 
-body.oscuro .mini-tarjeta {
-    background-color: #494949;
-    color: #FFFFFF;
-}
-
+body.oscuro .mini-tarjeta,
 body.oscuro .lista-habilidades li {
-    background-color: #494949;
+    background-color: #858585;
     color: #FFFFFF;
-    border-color: #686868;
+    border-color: #AAAAAA;
 }
 
-body.oscuro .menu a {
-    color: #F4ACB7;
-}
-
+body.oscuro .menu a,
 body.oscuro .tarjeta a {
     color: #F4ACB7;
 }
@@ -525,16 +520,19 @@ body.oscuro .boton {
 
 body.oscuro input,
 body.oscuro textarea {
-    background-color: #494949;
+    background-color: #858585;
     color: #FFFFFF;
-    border: 1px solid #686868;
+    border: 1px solid #AAAAAA;
 }
 
-body.oscuro .tabla-formacion th,
-body.oscuro .tabla-formacion td {
-    color: #FFFFFF;
-    border-color: #686868;
+body.oscuro .error {
+    color: #FFB3B3;
 }
+
+body.oscuro .exito {
+    color: #A7F3D0;
+}
+
 
 
 
