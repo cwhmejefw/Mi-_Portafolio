@@ -494,18 +494,6 @@ body.oscuro .tarjeta {
     background-color: #f4acb7;
 }
 
-/* Elementos adicionales del modo oscuro */
-body.oscuro .mini-tarjeta {
-    background-color: #efcfe3;
-}
-
-body.oscuro .error {
-    color: #B91C1C;
-}
-
-body.oscuro .exito {
-    color: #15803D;
-}
 
 
 
