@@ -463,7 +463,6 @@ body {
 }
 
 
-
 /* 19. Modo oscuro */
 .boton-tema {
     margin-top: 1rem;
@@ -473,68 +472,15 @@ body {
 }
 
 body.oscuro {
-    --fondo: #777078;
-    --texto: #FFFFFF;
-    --borde: #E8A1C5;
-    --primario: #F72585;
-
-    background-color: var(--fondo);
-    color: var(--texto);
-}
-
-body.oscuro .cabecera {
-    background-color: #8B7F89;
-    color: #FFFFFF;
+    --fondo: #e2aef2;
+    --texto: #E2E8F0;
+    --borde: #ef8ec3;
+    --primario: #e75e80;
 }
 
 body.oscuro .tarjeta {
-    background-color: #A395A0;
-    border-color: #E8A1C5;
-    color: #FFFFFF;
+    background-color: #f4acb7;
 }
-
-body.oscuro .tarjeta h2 {
-    color: #F72585;
-}
-
-body.oscuro .mini-tarjeta,
-body.oscuro .lista-habilidades li {
-    background-color: #B6A5B2;
-    color: #FFFFFF;
-    border-color: #E8A1C5;
-}
-
-body.oscuro .menu a,
-body.oscuro .tarjeta a {
-    color: #F72585;
-}
-
-body.oscuro .boton {
-    background-color: #F72585;
-    color: #FFFFFF;
-}
-
-body.oscuro input,
-body.oscuro textarea {
-    background-color: #B6A5B2;
-    color: #FFFFFF;
-    border: 1px solid #E8A1C5;
-}
-
-body.oscuro .error {
-    color: #FFE0E0;
-}
-
-body.oscuro .exito {
-    color: #D1FAE5;
-}
-
-body.oscuro .pie {
-    color: #FFFFFF;
-}
-
-
-
 
 
 /* 20. Total de proyectos */
