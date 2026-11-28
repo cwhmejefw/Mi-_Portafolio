@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi portafolio</title>
+  <link rel="stylesheet" href="stilos.css">
+  <script src="apps.js" defer></script>
+</head>
+
+<body>
+
+  <a href="#" class="volver-arriba" aria-label="Volver arriba">↑</a>
+
+  <!-- Cabecera -->
+  
+  <header class="cabecera">
+  <p id="saludo"></p>
+    <nav class="menu">
+    <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#formacion">Formación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+    </ul>
+</nav>
+
+    <h1>Mi portafolio personal </h1>
+    <h2>Estudiante de Desarrollo de Software</h2>
+    
+<button class="boton-tema" id="boton-tema">Modo oscuro</button>
+  </header>
+
+
+  <main>
+
+    <!-- Tarjeta principal -->
+   
+
+<!-- Presentación personal -->
+<section id="sobre-mi" class="tarjeta presentacion">
+
+    <div
+
+   class="presentacion-contenido">
+
+        <img src="images/mifoto.jpg.jpeg" alt="Mi foto" class="foto">
+
+        <div class="info-principal">
+            <p class="etiqueta-presentacion">UN POCO SOBRE MÍ</p>
+
+            <h2>Hola, soy <span>Camila Sanchez</span></h2>
+
+            <h3>Estudiante de Desarrollo de Software</h3>
+
+            <p>
+  Soy estudiante de Desarrollo de Software. Me interesa la tecnología, 
+  creaciones de sitios web, la inteligencia artificial. Me gusta aprender 
+  nuevas herramientas y desarrollar proyectos.
+</p>
+
+<p id="texto-extra" class="extra oculto">
+  Actualmente estoy fortaleciendo mis conocimientos en HTML semántico, CSS y JavaScript.
+</p>
+
+<!-- Botón con id="leer-mas" -->
+<button id="leer-mas" class="boton-tema">Leer más</button>
+
+                
+            
+        </div>
+
+       
+
+    <div class="botones-presentacion">
+        <a href="#proyectos" class="boton">Proyectos</a>
+        <a href="#contacto" class="boton boton-secundario">Contacto</a>
+    </div>
+
+</section>
+</div>
+       
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- Intereses -->
+<section class="tarjeta" id="intereses">
+    <h2>Mis intereses</h2>
+
+    <div class="fila">
+        <article class="mini-tarjeta">
+            <h3>Inteligencia artificial</h3>
+        </article>
+
+        <article class="mini-tarjeta">
+            <h3>Tecnología</h3>
+        </article>
+
+        <article class="mini-tarjeta">
+            <h3>Diseño web</h3>
+        </article>
+
+        <article class="mini-tarjeta">
+            <h3>Innovación</h3>
+        </article>
+
+        <article class="mini-tarjeta">
+            <h3>Programación</h3>
+        </article>
+
+        <article class="mini-tarjeta">
+            <h3>Herramientas digitales</h3>
+        </article>
+    </div>
+</section>
+
+
+<!-- Habilidades -->
+<section class="tarjeta" id="habilidades">
+    <h2>Mis habilidades</h2>
+
+    <ul class="lista-habilidades" id="lista-habilidades"></ul>
+</section>
+
+
+<!-- Servicios -->
+<section class="tarjeta" id="servicios">
+    <h2>Mis servicios</h2>
+
+    <p class="total" id="total-servicios"></p>
+
+    <div class="fila" id="servicios-lista"></div>
+</section>
+
+    <!-- Proyectos -->
+    <section class="tarjeta" id="proyectos">
+
+      <h2>Proyectos</h2>
+
+      <p class="total" id="total-proyectos"></p>
+<div class="galeria" id="galeria"></div>
+
+    </section>
+
+
+    <!-- Formación -->
+    <section id="formacion" class="tarjeta">
+
+      <h2>Formación</h2>
+
+      <table class="tabla-formacion">
+
+        <thead>
+          <tr>
+            <th>Año</th>
+            <th>Estudios y cursos</th>
+            <th>Institución</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>2026</td>
+            <td>Ingeniería de Software con IA</td>
+            <td>Senati</td>
+          </tr>
+
+          <tr>
+            <td>2026</td>
+            <td>Desarrollo web</td>
+            <td>Senati</td>
+          </tr>
+
+          <tr>
+            <td>2025</td>
+            <td>Base de datos</td>
+            <td>Academia</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </section>
+
+
+    <!-- Contacto -->
+    <section class="tarjeta" id="contacto">
+
+      <h2>Contacto</h2>
+
+      <p>
+        Para más información sobre mi portafolio personal, puedes completar el
+        siguiente formulario.
+      </p>
+<form class="formulario" id="formulario" novalidate>
+<label for="nombre">Nombre</label>
+<input type="text" id="nombre" name="nombre" required>
+<p class="error" id="error-nombre"></p>
+<label for="correo">Correo</label>
+<input type="email" id="correo" name="correo" required>
+<p class="error" id="error-correo"></p>
+<label for="mensaje">Mensaje</label>
+<textarea id="mensaje" name="mensaje" rows="4" maxlength="300"></textarea>
+<p class="contador" id="contador">0 / 300</p>
+<p class="error" id="error-mensaje"></p>
+<button type="submit" class="boton">Enviar</button>
+<p class="exito" id="mensaje-exito"></p>
+<p class="error" id="error-nombre"></p>
+
+<p class="error" id="error-correo"></p>
+
+<p class="error" id="error-mensaje"></p>
+</form>
+    </section>
+
+  </main>
+
+
+  <!-- Pie de página -->
+  <footer class="pie">
+    <p>&copy; <span id="anio">2026</span> CAMILA SANCHEZ ARRONIS</p>
+
+  </footer>
+
+</body>
+</html>
