@@ -473,66 +473,65 @@ body {
 }
 
 body.oscuro {
-    --fondo: #555555;
+    --fondo: #777078;
     --texto: #FFFFFF;
-    --borde: #999999;
-    --primario: #F4ACB7;
+    --borde: #E8A1C5;
+    --primario: #F72585;
 
     background-color: var(--fondo);
     color: var(--texto);
 }
 
 body.oscuro .cabecera {
-    background-color: #666666;
+    background-color: #8B7F89;
     color: #FFFFFF;
 }
 
 body.oscuro .tarjeta {
-    background-color: #707070;
-    border-color: #999999;
+    background-color: #A395A0;
+    border-color: #E8A1C5;
     color: #FFFFFF;
 }
 
 body.oscuro .tarjeta h2 {
-    color: #F4ACB7;
+    color: #F72585;
 }
 
 body.oscuro .mini-tarjeta,
 body.oscuro .lista-habilidades li {
-    background-color: #858585;
+    background-color: #B6A5B2;
     color: #FFFFFF;
-    border-color: #AAAAAA;
+    border-color: #E8A1C5;
 }
 
 body.oscuro .menu a,
 body.oscuro .tarjeta a {
-    color: #F4ACB7;
-}
-
-body.oscuro .pie {
-    color: #FFFFFF;
+    color: #F72585;
 }
 
 body.oscuro .boton {
-    background-color: #E75E80;
+    background-color: #F72585;
     color: #FFFFFF;
 }
 
 body.oscuro input,
 body.oscuro textarea {
-    background-color: #858585;
+    background-color: #B6A5B2;
     color: #FFFFFF;
-    border: 1px solid #AAAAAA;
+    border: 1px solid #E8A1C5;
 }
 
 body.oscuro .error {
-    color: #FFB3B3;
+    color: #FFE0E0;
 }
 
 body.oscuro .exito {
-    color: #A7F3D0;
+    color: #D1FAE5;
 }
 
+body.oscuro .pie {
+    color: #FFFFFF;
+}
 
 
 
